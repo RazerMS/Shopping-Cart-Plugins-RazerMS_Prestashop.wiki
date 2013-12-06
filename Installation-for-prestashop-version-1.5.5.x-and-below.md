@@ -25,3 +25,8 @@ Prestashop version 1.5.5.x and below
 *Replace xxxxxxxxxxxxxx with your shoppingcart domain
     
 1. Save the configuration.
+
+## Notes
+
+* Please test with sandbox account first before using a real one
+* If you encounter any problem, Submit an issued or mail to our support@molpay.com
