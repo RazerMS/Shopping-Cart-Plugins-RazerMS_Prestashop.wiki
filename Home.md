@@ -1,1 +1,1 @@
-Welcome to the Prestashop Plugin wiki!
+Welcome to the MOLPay Prestashop Plugin wiki!
