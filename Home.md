@@ -1,1 +1,1 @@
-Welcome to the Prestashop_Plugin wiki!
+Welcome to the Prestashop Plugin wiki!
