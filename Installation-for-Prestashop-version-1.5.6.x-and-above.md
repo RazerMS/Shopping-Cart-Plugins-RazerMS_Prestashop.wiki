@@ -17,14 +17,6 @@ Prestashop version 1.5.5.x and above
 
 1. Fill in the Merchant ID and Merchant Vkey. If you ain't get it. Please contact our support.
 
-1. Save the configuration. Then login to MOLPay merchant system. [MOLPay Merchant Login](https://www.onlinepayment.com.my/MOLPay/)
-
-1. Click on the MERCHANT PROFILE menu. Fill in return URL and Callback URL with your shopping cart URL.
-```Return URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=validation```  
-```Callback URL : ```  
-*Replace xxxxxxxxxxxxxx with your shoppingcart domain  
-*For Callback URL, we will provide an update later. Sorry for inconvenience. 
-    
 1. Save the configuration.
 
 ## Notes
