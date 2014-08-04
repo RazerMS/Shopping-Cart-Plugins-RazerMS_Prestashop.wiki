@@ -1,5 +1,5 @@
 ## Requirement
-Prestashop version 1.5.5.x and above
+Prestashop version 1.5.6.x/1.6.0.x and above
 
 ## Installation instruction
 1. Download this plugin for release channel [Version 2.x.x](https://github.com/MOLPay/Prestashop_Plugin/tree/v1.5.6.0), Extract/Unzip the files.
