@@ -2,7 +2,7 @@
 Prestashop version 1.6.0.x and above
 
 ## Installation instruction
-- Download this plugin for release channel [Version 2.1.x](https://github.com/MOLPay/Prestashop_Plugin/blob/v1.6.0.9/dist/molpay-v1.6.zip?raw=true), Extract/Unzip the files.
+- Download this plugin for release channel [Version 2.1.x](https://github.com/MOLPay/Prestashop_Plugin/blob/v1.6.0.9/dist/molpay-v1.6_seamless.zip?raw=true), Extract/Unzip the files.
 
 - Upload or copy those file and folder into your Prestashop root folder.
 
