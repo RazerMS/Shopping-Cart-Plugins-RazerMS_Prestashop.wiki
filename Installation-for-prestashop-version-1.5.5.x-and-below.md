@@ -2,7 +2,7 @@
 Prestashop version 1.5.5.x and below
 
 ## Installation instruction
-1. Download this plugin for release channel [Version 1.0.0](https://github.com/MOLPay/Prestashop_Plugin/releases/tag/v1.0.0), Extract/Unzip the files.
+1. Download this plugin for release channel [Version 1.x.x](https://github.com/MOLPay/Prestashop_Plugin/blob/master/dist/molpay-v1.5.5.zip?raw=true), Extract/Unzip the files.
 
 1. Upload or copy those file and folder into your Prestashop root folder.
 
@@ -20,8 +20,11 @@ Prestashop version 1.5.5.x and below
 1. Save the configuration. Then login to MOLPay merchant system. [MOLPay Merchant Login](https://www.onlinepayment.com.my/MOLPay/)
 
 1. Click on the MERCHANT PROFILE menu. Fill in return URL and Callback URL with your shopping cart URL.
+
 ```Return URL : http://xxxxxxxxxxxxxx/modules/molpay/validation.php```
+
 ```Callback URL : http://xxxxxxxxxxxxxx/modules/molpay/mpcallback.php```  
+
 *Replace xxxxxxxxxxxxxx with your shoppingcart domain
     
 1. Save the configuration.
