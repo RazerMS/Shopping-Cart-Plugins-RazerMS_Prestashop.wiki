@@ -1,3 +1,5 @@
+![Screenshot for Seamless Integration](https://cloud.githubusercontent.com/assets/4816292/5699676/4efd1a88-9a68-11e4-834d-45e61bcf7d37.jpg)
+
 ## Requirement
 Prestashop version 1.6.0.x and above
 
