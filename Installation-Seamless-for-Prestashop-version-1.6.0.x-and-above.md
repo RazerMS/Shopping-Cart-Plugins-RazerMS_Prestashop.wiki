@@ -23,8 +23,6 @@ Prestashop version 1.6.0.x and above
   
   ``Return URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=validation``
 
- ``Notificarion URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=notification_ipn``
-
   ``Callback URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=callback_ipn`` 
   
 *Replace xxxxxxxxxxxxxx with your shoppingcart domain
