@@ -17,13 +17,13 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 
 [[/images/Prestashop-1.6.x-Checkout-Page-Preview-v2.2.1.png]]
 
-### Admin - Module List
+### Back Office - Module List
 
 [[/images/Prestashop-1.6.x-Admin-Module-List-Preview-v2.2.1.png]]
 
-### Admin - Configuration
+### Back Office - Configuration
 
-[[/images/Prestashop-1.6.x-Admin-Configuration-Page-Preview-v2.2.1]]
+[[/images/Prestashop-1.6.x-Admin-Configuration-Page-Preview-v2.2.1.png]]
 
 ## Latest Updates
 
