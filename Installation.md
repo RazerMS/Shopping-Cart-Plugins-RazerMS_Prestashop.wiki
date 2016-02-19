@@ -8,3 +8,5 @@
 3. Login at Prestashop Back Office as admin and navigate to menu `Modules & Services` > `Modules & Services`.
 
 4. Search `MOLPay`. Click the install button if it's not being install yet.
+
+Next: [Configuration](Configuration)
