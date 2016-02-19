@@ -8,5 +8,5 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 
 ## Getting Started
 
-- [[ Install | Installation ]]
-- [[ Configure | Configuration ]]
+- [[ Installation | Installation ]]
+- [[ Configuration | Configuration ]]
