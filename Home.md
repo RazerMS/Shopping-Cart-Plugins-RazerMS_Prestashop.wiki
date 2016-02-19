@@ -10,3 +10,11 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 
 - [[ Installation | Installation ]]
 - [[ Configuration | Configuration ]]
+
+## Latest Updates
+
+Checkout the [Releases](https://github.com/MOLPay/Prestashop_Plugin/releases) page to get a listing of all the recent releases.
+
+## Checkout Preview Page
+
+[[/images/Prestashop-1.6.x-Checkout-Page-Preview-v2.2.1.png]]
