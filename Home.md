@@ -8,8 +8,8 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 
 ## Getting Started
 
-- [[ Installation | Installation ]]
-- [[ Configuration | Configuration ]]
+- [[ Installation for Prestashop version 1.5.6.x&1.6.0.x and above | Installation-for-Prestashop-version-1.5.6.x&1.6.0.x-and-above ]]
+- [[ Installation for prestashop version 1.5.5.x and below | Installation-for-prestashop-version-1.5.5.x-and-below ]]
 
 ## Preview
 
