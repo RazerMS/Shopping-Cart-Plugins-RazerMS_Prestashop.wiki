@@ -11,9 +11,19 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 - [[ Installation | Installation ]]
 - [[ Configuration | Configuration ]]
 
-## Checkout Preview Page
+## Preview
+
+### Checkout Page
 
 [[/images/Prestashop-1.6.x-Checkout-Page-Preview-v2.2.1.png]]
+
+### Admin - Module List
+
+[[/images/Prestashop-1.6.x-Admin-Module-List-Preview-v2.2.1.png]]
+
+### Admin - Configuration
+
+[[/images/Prestashop-1.6.x-Admin-Configuration-Page-Preview-v2.2.1]]
 
 ## Latest Updates
 
