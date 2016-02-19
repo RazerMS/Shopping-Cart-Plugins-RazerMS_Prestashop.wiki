@@ -8,7 +8,7 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 
 ## Getting Started
 
-- [Getting Started](https://github.com/MOLPay/Prestashop_Plugin#prerequisites)
+- [Prerequisites](https://github.com/MOLPay/Prestashop_Plugin#prerequisites)
 - [[ Installation | Installation ]]
 - [[ Configuration| Configuration]]
 
