@@ -9,4 +9,4 @@
 
 4. Search `MOLPay`. Click the install button if it's not being install yet.
 
-Next: [Configuration](Configuration)
+Next: [[ Configuration| Configuration]]
