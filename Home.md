@@ -1,3 +1,12 @@
-Welcome to the MOLPay Prestashop Plugin wiki!
+[[/images/molpay-developer.jpg]]
 
-![Seamless Demo Picture](https://github.com/MOLPay/Prestashop_Plugin/wiki/images/Prestashop-1.6.x-Checkout-Page-Preview-v2.2.1.png)
+__Welcome to the MOLPay Prestashop Plugin Wiki__.   
+The MOLPay Prestashop Plugin makes it easy to add MOLPay support to your Prestashop shopping cart.  In this wiki, we will discuss how to install & configure your application to use the plugin.
+
+> **NOTE: MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
+Use at your own risk. Please backup any critical data before proceeding. For any query or assistance, please email to support@molpay.com.**
+
+## Getting Started
+
+- [[ Install | Installation ]]
+- [[ Configure | Configuration ]]
