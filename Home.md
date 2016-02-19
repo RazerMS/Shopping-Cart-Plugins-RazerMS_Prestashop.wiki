@@ -9,6 +9,7 @@ Use at your own risk. Please backup any critical data before proceeding. For any
 ## Getting Started
 
 - [[ Installation | Installation ]]
+- [[ Configuration| Configuration]]
 
 ## Preview
 
