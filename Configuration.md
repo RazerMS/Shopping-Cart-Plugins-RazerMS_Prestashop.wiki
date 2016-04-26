@@ -16,5 +16,4 @@
 
 Update Return URL and Callback URL in your merchant profile.
 
-* Return URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=validation
 * Callback URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=callback_ipn
