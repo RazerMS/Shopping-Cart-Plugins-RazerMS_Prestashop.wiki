@@ -12,8 +12,8 @@
 
 ***
 
-### Merchant Profile
+### MOLPay Merchant Profile
 
-Update Return URL and Callback URL in your merchant profile.
+Update Callback URL in your MOLPay merchant profile.
 
 * Callback URL : http://xxxxxxxxxxxxxx/index.php?fc=module&module=molpay&controller=callback_ipn
