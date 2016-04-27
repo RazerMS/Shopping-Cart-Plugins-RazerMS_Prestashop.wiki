@@ -6,7 +6,5 @@
 4. Tick a channel name that you subscribe (Only available at Prestashop Version 1.5.6.x and above - Using Seamless Integration). 
 [[images/Prestashop-1.6.x-Admin-Configuration-Page-Preview-v2.2.1.png]]
 5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Merchant Profile`**_ page. Scroll down until you see _**`Callback URL`**_. Fill in the value at textbox as below:
-
-** Callback URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
-
-** Set enable Callback IPN to YES.
+    * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
+    * Set enable Callback IPN to YES.
