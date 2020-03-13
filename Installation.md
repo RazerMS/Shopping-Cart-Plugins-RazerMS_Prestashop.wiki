@@ -4,6 +4,6 @@
 
 3. Login at Prestashop Back Office as admin and navigate to menu _**`Modules & Services`**_ > _**`Modules & Services`**_.
 
-4. Search _**`MOLPay`**_. Click the _**`install`**_ button if it's not being install yet.
+4. Search _**`Razer Merchant Services`**_. Click the _**`install`**_ button if it's not being install yet.
 
 Next: [[ Configuration| Configuration]]
