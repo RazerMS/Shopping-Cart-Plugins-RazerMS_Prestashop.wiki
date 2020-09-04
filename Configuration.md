@@ -6,6 +6,8 @@
 4. Tick a channel name that you subscribe (Only available at Prestashop Version 1.5.6.x and above - Using Seamless Integration). 
 ![Annotation 2020-03-13 160920](https://user-images.githubusercontent.com/19460508/76601998-05a3ef80-6545-11ea-96d2-290032960084.png)
 5. Login to _**`RazerMS Merchant Portal`**_, navigate to _**`Transactions -> Settings`**_ page. Scroll down until you see _**`Callback URL`**_. Fill in the value at textbox as below:
+    * Return URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
+    * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
     * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
     * Set enable Callback IPN to YES.
     * Set enable Return IPN to YES.
