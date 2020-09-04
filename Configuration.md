@@ -9,5 +9,6 @@
     * Return URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
     * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
     * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/index.php?fc=module&module=molpay&controller=callback_ipn
-    * Set enable Callback IPN to YES.
     * Set enable Return IPN to YES.
+    * Set enable Notification IPN to YES.
+    * Set enable Callback IPN to YES.
